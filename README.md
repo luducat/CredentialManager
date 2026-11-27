@@ -1,5 +1,14 @@
 # CredentialManager
 
+> **This repository is archived. Use upstream.**
+>
+> The changes made in this fork were adopted by
+> [AdysTech/CredentialManager](https://github.com/AdysTech/CredentialManager)
+> in February 2026 (pull request #72) and are published on NuGet as
+> [AdysTech.CredentialManager](https://www.nuget.org/packages/AdysTech.CredentialManager)
+> 3.1.0. The package `shakeyourbunny.CredentialManager` named below was never
+> published. Issues and pull requests belong upstream.
+
 [![NuGet](https://img.shields.io/nuget/v/shakeyourbunny.CredentialManager)](https://www.nuget.org/packages/shakeyourbunny.CredentialManager)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
